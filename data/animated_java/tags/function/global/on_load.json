@@ -1,0 +1,4 @@
+{
+	"replace": false,
+	"values": ["joao:barco/on_load", "joao:oak_wagon/on_load", "joao:spruce_wagon/on_load"]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "lll",
+    "bf ",
+    "www"
+  ],
+  "key": {
+    "l": "#minecraft:wool",
+    "f": "#minecraft:wooden_fences",
+    "b": "#minecraft:chest_boats",
+    "w": "#minecraft:planks"
+  },
+  "result": {
+    "id": "minecraft:oak_chest_boat",
+    "components": {
+      "minecraft:item_name": "Barco",
+      "minecraft:entity_data": {
+        "id": "minecraft:oak_chest_boat",
+        "Tags": [
+          "joao.barco",
+          "joao.novo"
+        ]
+      }
+    }
+  }
+}

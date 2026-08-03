@@ -1,0 +1,15 @@
+{
+  "condition": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "minecraft:equipment": {
+      "body": {
+        "components": {
+          "minecraft:enchantments": {
+            "joao:oak_wagon": 1
+          }
+        }
+      }
+    }
+  }
+}
